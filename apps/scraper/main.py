@@ -7,7 +7,7 @@ def scrape_example():
         response = requests.get(url)
         response.raise_for_status()
 
-        soup = BeautifulSoup(response.text, 'html.parser')
+        soup = BeautifulSoup(response.text, 'lxml')
 
         title = soup.title.string
         print(f"Page Title: {title}")
